@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumo Wrestling</title>
+    <link rel="stylesheet" href="../css/scratch.css">
+</head>
+
+<body>
+<a href="#top" style="position: fixed; bottom: 1rem; right: 1rem;">Back to Top</a>
+<div id="top"></div>
+<div class="navigation">
+    <a href="../index.html">Professional Website</a> |
+    <a href="app.html">Dollardle</a>
+</div>
+<header class="hero">
+    <h1>Sumo Wrestling</h1>
+    <p>Japan's traditional sport of strength, balance, ritual, and discipline</p>
+</header>
+<main class="content">
+    <div style="display: flex; align-items: center; gap: 2rem;">
+        <section style="flex: 1;">
+            <h2>How Sumo Wrestling Works</h2>
+            <ol>
+                <li>Basic bout rules
+                    <ul>
+                        <li>Push the opponent out of the ring</li>
+                        <li>Make the opponent touch the ground</li>
+                        <li>First wrestler to lose or leave the ring loses</li>
+                    </ul>
+                </li>
+                <li>Important skills
+                    <ul>
+                        <li>Balance</li>
+                        <li>Explosive strength</li>
+                        <li>Timing and footwork</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+        <div style="width: 50%; text-align: center;">
+            <h2>What is Sumo Wrestling?</h2>
+            <button type="button" id="sumo-video" style="width: 100%; max-width: 420px; padding: 0; border: 0; background: none; cursor: pointer;" aria-label="Play Sumo Wrestling 101">
+                <img src="../assets/img/sumo.jpg" alt="Sumo Wrestling 101 | National Geographic" style="width: 100%; height: auto;">
+            </button>
+            <p id="sumo-video-title">
+                <a href="https://www.youtube.com/watch?v=Cj_QyxPZE8M" style="color: #7a1f1f; font-weight: bold;">Sumo Wrestling 101 | National Geographic</a>
+            </p>
+        </div>
+    </div>
+</main>
+<div class="tableauPlaceholder" id="viz1797572706144" style="position: relative; margin-top: 120px;">
+    <noscript>
+        <a href="#"><img alt="Dupl dashboard (2)" src="https://public.tableau.com/static/images/Su/SumoWrestlingThroughTime-Updated/Dupldashboard2/1_rss.png" style="border: none" /></a>
+    </noscript>
+    <object class="tableauViz" style="display:none;">
+        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+        <param name="embed_code_version" value="3" />
+        <param name="site_root" value="" />
+        <param name="name" value="SumoWrestlingThroughTime-Updated/Dupldashboard2" />
+        <param name="tabs" value="no" />
+        <param name="toolbar" value="yes" />
+        <param name="static_image" value="https://public.tableau.com/static/images/Su/SumoWrestlingThroughTime-Updated/Dupldashboard2/1.png" />
+        <param name="animate_transition" value="yes" />
+        <param name="display_static_image" value="yes" />
+        <param name="display_spinner" value="yes" />
+        <param name="display_overlay" value="yes" />
+        <param name="display_count" value="yes" />
+        <param name="language" value="en-US" />
+    </object>
+</div>
+<script type="text/javascript">
+    var divElement = document.getElementById('viz1797572706144');
+    var vizElement = divElement.getElementsByTagName('object')[0];
+    vizElement.style.width = '100%';
+    vizElement.style.height = '4327px';
+    var scriptElement = document.createElement('script');
+    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+</script>
+<script>
+    document.getElementById("sumo-video").addEventListener("click", function () {
+        this.outerHTML = '<iframe src="https://www.youtube.com/embed/Cj_QyxPZE8M?autoplay=1" title="Sumo Wrestling 101 | National Geographic" width="420" height="236" style="max-width: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+        document.getElementById("sumo-video-title").remove();
+    });
+</script>
+</body>
+
+</html>

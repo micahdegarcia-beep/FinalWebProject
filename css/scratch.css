@@ -1,0 +1,21 @@
+body {
+    background: #f8f1e5;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.navigation {
+    background: #7a1f1f;
+    text-align: center;
+    padding: 0.75rem 0;
+}
+
+.navigation a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hero {
+    background: #d8b56b;
+    text-align: center;
+}
